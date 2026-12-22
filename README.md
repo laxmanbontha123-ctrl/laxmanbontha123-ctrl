@@ -6,18 +6,17 @@ I'm a Computer Science Engineering student from Hyderabad, India, interested in 
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering — expected 2028
 - 🎓 Diploma in Computer Engineering — SBTET, C21
-- 🛠️ Building with Next.js, React, TypeScript, and Firebase
-- 🌱 Currently strengthening my skills in Python, Java, SQL, and AI-assisted applications
+- 🛠️ Building with Next.js, React, TypeScript, Firebase, and Prisma
+- 🌱 Strengthening my skills in Python, Java, SQL, and AI-assisted applications
 - 🤝 Interested in internships, collaborative projects, and opportunities to learn
 
 ## Featured Projects
 
 ### 🩸 HemoLink-AI — Smart Blood Bank Management System
-[View project repository](https://github.com/gundlapallipavani31-lang/hemolink-ai)
 
-I developed this project for another project owner. The source repository is hosted and maintained under their GitHub account, not mine.
+**My development work, hosted in the project owner's repository:** [View HemoLink-AI source](https://github.com/gundlapallipavani31-lang/hemolink-ai)
 
-A healthcare-focused web application for blood request handling and blood bank workflows, including donor coordination and inventory-related processes.
+I developed this healthcare-focused application for another project owner. The source repository is hosted and maintained under their GitHub account, not mine. The application focuses on blood request handling and blood bank workflows, including donor coordination and inventory-related processes.
 
 **Technologies:** Next.js, React, TypeScript, Tailwind CSS, Firebase
 
@@ -25,13 +24,25 @@ A healthcare-focused web application for blood request handling and blood bank w
 
 An AI-powered farming assistant project focused on crop disease detection, weather insights, market prices, and farming recommendations.
 
+### 🎓 [Career Intelligence AI](https://github.com/laxmanbontha123-ctrl/career-intelligence-ai)
+
+An AI-assisted career development platform with learner profiles, role-based skill-gap analysis, personalized learning roadmaps, resume analysis, mock interviews, career mentoring, and opportunity matching.
+
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS, Firebase Authentication, Prisma, MariaDB/MySQL, Gemini API
+
+### 🏫 [AcademyDesk AI](https://github.com/laxmanbontha123-ctrl/academy-desk-ai)
+
+A student and admin portal for academy workflows, including courses, schedules, payments, certificates, internship information, announcements, and AI-assisted student support ticket triage.
+
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS, Firebase Authentication, Firestore, Firebase Admin SDK, OpenAI API
+
 ## Technologies & Tools
 
 **Web development**  
 `JavaScript` · `TypeScript` · `React` · `Next.js` · `Tailwind CSS`
 
 **Backend & data**  
-`Firebase` · `SQL`
+`Firebase` · `Firestore` · `Prisma` · `MariaDB / MySQL` · `SQL`
 
 **Programming & tools**  
 `Python` · `Java` · `Git` · `GitHub`
