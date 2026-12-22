@@ -22,19 +22,31 @@ I developed this healthcare-focused application for another project owner. The s
 
 ### 🌾 [Kisan-Mithra — Smart Farming Assistant](https://github.com/laxmanbontha123-ctrl/kisan-mithra)
 
-An AI-powered farming assistant project focused on crop disease detection, weather insights, market prices, and farming recommendations.
+AI-powered farming assistant focused on crop disease detection, weather insights, market prices, and farming recommendations.
+
+**Live demo:** [kisan-mithra.vercel.app](https://kisan-mithra.vercel.app/login)
+
+![Kisan-Mithra login preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/kisan-mithra/main/images/kisan-mithra-login.webp)
 
 ### 🎓 [Career Intelligence AI](https://github.com/laxmanbontha123-ctrl/career-intelligence-ai)
 
-An AI-assisted career development platform with learner profiles, role-based skill-gap analysis, personalized learning roadmaps, resume analysis, mock interviews, career mentoring, and opportunity matching.
+AI-assisted career development platform with learner profiles, role-based skill-gap analysis, personalized learning roadmaps, resume analysis, mock interviews, career mentoring, and opportunity matching.
 
 **Technologies:** Next.js, React, TypeScript, Tailwind CSS, Firebase Authentication, Prisma, MariaDB/MySQL, Gemini API
 
+**Live demo:** [career-intelligence-ai-six.vercel.app](https://career-intelligence-ai-six.vercel.app)
+
+![CareerIntel landing page preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/career-intelligence-ai/main/images/careerintel-landing.webp)
+
 ### 🏫 [AcademyDesk AI](https://github.com/laxmanbontha123-ctrl/academy-desk-ai)
 
-A student and admin portal for academy workflows, including courses, schedules, payments, certificates, internship information, announcements, and AI-assisted student support ticket triage.
+Student and admin portal for academy workflows, including courses, schedules, payments, certificates, internship information, announcements, and AI-assisted student support ticket triage.
 
 **Technologies:** Next.js, React, TypeScript, Tailwind CSS, Firebase Authentication, Firestore, Firebase Admin SDK, OpenAI API
+
+**Live demo:** [academy-desk-ai.vercel.app](https://academy-desk-ai.vercel.app)
+
+![AcademyDesk AI sign-in preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/academy-desk-ai/main/images/academydesk-signin.webp)
 
 ## Technologies & Tools
 
