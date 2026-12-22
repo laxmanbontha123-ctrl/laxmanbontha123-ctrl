@@ -12,7 +12,10 @@ I'm a Computer Science Engineering student from Hyderabad, India, interested in 
 
 ## Featured Projects
 
-### 🩸 [HemoLink-AI — Smart Blood Bank Management System](https://github.com/gundlapallipavani31-lang/hemolink-ai)
+### 🩸 HemoLink-AI — Smart Blood Bank Management System
+[View project repository](https://github.com/gundlapallipavani31-lang/hemolink-ai)
+
+I developed this project for another project owner. The source repository is hosted and maintained under their GitHub account, not mine.
 
 A healthcare-focused web application for blood request handling and blood bank workflows, including donor coordination and inventory-related processes.
 
