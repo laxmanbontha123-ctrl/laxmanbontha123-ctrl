@@ -46,8 +46,6 @@ Student and admin portal for academy workflows, including courses, schedules, pa
 
 **Live demo:** [academy-desk-ai.vercel.app](https://academy-desk-ai.vercel.app)
 
-![AcademyDesk AI sign-in preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/academy-desk-ai/main/images/academydesk-signin.webp)
-
 ## Technologies & Tools
 
 **Web development**  
