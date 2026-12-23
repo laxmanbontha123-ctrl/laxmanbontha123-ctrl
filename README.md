@@ -26,7 +26,7 @@ AI-powered farming assistant focused on crop disease detection, weather insights
 
 **Live demo:** [kisan-mithra.vercel.app](https://kisan-mithra.vercel.app/login)
 
-![Kisan-Mithra login preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/kisan-mithra/main/images/kisan-mithra-login.webp)
+![Kisan-Mithra login preview](https://raw.githubusercontent.com/laxmanbontha123-ctrl/kisan-mithra/main/images/kisan-mithra-login.jpg)
 
 ### 🎓 [Career Intelligence AI](https://github.com/laxmanbontha123-ctrl/career-intelligence-ai)
 
